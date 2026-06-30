@@ -1,0 +1,782 @@
+[
+  {
+    "city": "Roma",
+    "date": "2026-07-02",
+    "time": "",
+    "attraction": "Chegada em Roma",
+    "obs": "",
+    "coords": [
+      12.502,
+      41.9014
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-02",
+    "time": "",
+    "attraction": "Jantar",
+    "obs": "Trattoria Vecchia Roma",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "10:30",
+    "attraction": "Hotel (Hotel Napoleon)",
+    "obs": "P.za Vittorio Emanuele II, 105, 00185 Roma RM",
+    "coords": [
+      12.503916,
+      41.893808
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "11:15",
+    "attraction": "Coliseu",
+    "obs": "Ingressos",
+    "coords": [
+      12.4922,
+      41.8902
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "12:45",
+    "attraction": "Palatino",
+    "obs": "",
+    "coords": [
+      12.4886,
+      41.888
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "13:45",
+    "attraction": "Fórum Romano",
+    "obs": "",
+    "coords": [
+      12.4853,
+      41.8925
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "14:30",
+    "attraction": "Lanche rápido",
+    "obs": "",
+    "coords": [
+      12.4862,
+      41.8915
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "15:30",
+    "attraction": "Caminhada pela Via Dei Fori Imperiali sentido Fontana Di Trevi",
+    "obs": "(22 min)",
+    "coords": [
+      12.4833,
+      41.9009
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "17:00",
+    "attraction": "Pantheon",
+    "obs": "Ingressos",
+    "coords": [
+      12.4769,
+      41.8986
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "18:10",
+    "attraction": "Caminhada até a Piazza Navona",
+    "obs": "(05 min)",
+    "coords": [
+      12.4731,
+      41.8989
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-03",
+    "time": "20:30",
+    "attraction": "Sair para jantar",
+    "obs": "",
+    "coords": [
+      12.473,
+      41.898
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-04",
+    "time": "08:30",
+    "attraction": "Hotel (Hotel Napoleon)",
+    "obs": "P.za Vittorio Emanuele II, 105, 00185 Roma RM",
+    "coords": [
+      12.503916,
+      41.893808
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-04",
+    "time": "09:15",
+    "attraction": "Dia no Vaticano (Museus do Vaticano e Capela Sistina)",
+    "obs": "Ingressos",
+    "coords": [
+      12.4536,
+      41.9067
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-04",
+    "time": "14:00",
+    "attraction": "Voltar para o TREM",
+    "obs": "",
+    "coords": [
+      12.502,
+      41.9014
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-04",
+    "time": "15:00",
+    "attraction": "Almoço",
+    "obs": "Mercato Centrale de Roma",
+    "coords": [
+      12.502,
+      41.9015
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-04",
+    "time": "17:00",
+    "attraction": "Basílica de Santa Maria Maggiore",
+    "obs": "",
+    "coords": [
+      12.4985,
+      41.8976
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-05",
+    "time": "06:30",
+    "attraction": "Basília de São Pedro ficar na fila",
+    "obs": "(2hrs)",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-05",
+    "time": "Dia Todo",
+    "attraction": "Andar Pelo Vaticano",
+    "obs": "",
+    "coords": [
+      12.4536,
+      41.9067
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma",
+    "date": "2026-07-05",
+    "time": "22:00",
+    "attraction": "Jogo do Brasil",
+    "obs": "Via Milazzo, 41/43 57",
+    "coords": [
+      12.5041,
+      41.9016
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Pompeia",
+    "date": "2026-07-06",
+    "time": "Dia Todo",
+    "attraction": "Passeio bate e volta Pompeia",
+    "obs": "Ingressos",
+    "coords": [
+      14.4849,
+      40.7462
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Roma > Florença",
+    "date": "2026-07-07",
+    "time": "Dia Todo",
+    "attraction": "Translado",
+    "obs": "Passagem",
+    "coords": [
+      11.2479,
+      43.7792
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-07",
+    "time": "15:00",
+    "attraction": "Basilica di Santa Maria Novella",
+    "obs": "",
+    "coords": [
+      11.2494,
+      43.7746
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-07",
+    "time": "16:00",
+    "attraction": "Basílica de S. Lourenço",
+    "obs": "",
+    "coords": [
+      11.2539,
+      43.7749
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-07",
+    "time": "18:00",
+    "attraction": "Mercato Centrale Firenze",
+    "obs": "",
+    "coords": [
+      11.2532,
+      43.7765
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Pisa",
+    "date": "2026-07-08",
+    "time": "Dia Todo",
+    "attraction": "Torre de Pisa, Batistério de Pisa, Camposanto Monumentale, Campo dei Miracoli, Santa Maria della Spina",
+    "obs": "Passagem + Ingresso",
+    "coords": [
+      10.3966,
+      43.7228
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-09",
+    "time": "08:30",
+    "attraction": "Hotel (Hotel Delle Nazioni)",
+    "obs": "Via Luigi Alamanni, 29, 50123 Firenze FI",
+    "coords": [
+      11.245823,
+      43.777166
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-09",
+    "time": "08:45",
+    "attraction": "Catedral de Santa Maria del Fiore",
+    "obs": "Chegue cedo para apreciar a fachada e entrar na nave principal da igreja assim que abrir.",
+    "coords": [
+      11.256,
+      43.7731
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-09",
+    "time": "10:00",
+    "attraction": "Caminhada pelo Centro Histórico",
+    "obs": "Siga em direção ao sul pela movimentada Via dei Calzaiuoli, passando pela icônica Piazza della Signoria (um verdadeiro museu a céu aberto) até chegar ao Uffizi.\n",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-09",
+    "time": "10:30",
+    "attraction": "Galleria degli Uffizi",
+    "obs": "Ingressos",
+    "coords": [
+      11.2556,
+      43.7678
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-09",
+    "time": "14:00",
+    "attraction": "Almoço",
+    "obs": "Faça uma pausa para descansar as pernas em uma das trattorias tradicionais nos arredores da praça. (Il Ricettario - Via Lambertesca, 22 R (entre o Uffizi e a Ponte Vecchio)Via Lambertesca, 22 R (entre o Uffizi e a Ponte Vecchio))",
+    "coords": [
+      12.502,
+      41.9015
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-09",
+    "time": "15:15",
+    "attraction": "Ponte Vecchio",
+    "obs": "Caminhada de 2 minutos saindo do museu. Atravesse a ponte histórica, veja as tradicionais joalherias e aprecie a vista do Rio Arno no fim de tarde",
+    "coords": [
+      11.2532,
+      43.768
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Florença",
+    "date": "2026-07-09",
+    "time": "16:00",
+    "attraction": "Hotel (Hotel Delle Nazioni)",
+    "obs": "Via Luigi Alamanni, 29, 50123 Firenze FI",
+    "coords": [
+      11.245823,
+      43.777166
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "Florença > Veneza",
+    "date": "2026-07-10",
+    "time": "08:00",
+    "attraction": "Hotel (Hotel Antiche Figure)",
+    "obs": "Fondamenta S. Simeon Piccolo, 687, 30135 Venezia VE",
+    "coords": [
+      12.321996,
+      45.440279
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "Florença > Veneza",
+    "date": "2026-07-10",
+    "time": "",
+    "attraction": "Translado",
+    "obs": "Passagem",
+    "coords": [
+      11.2479,
+      43.7792
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-10",
+    "time": "15:00",
+    "attraction": "Gondola + Chiesa di San Simeon Piccolo",
+    "obs": "",
+    "coords": [
+      12.3216,
+      45.4411
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-10",
+    "time": "16:00",
+    "attraction": "Basílica de Santa Maria Gloriosa dei Frari",
+    "obs": "",
+    "coords": [
+      12.3267,
+      45.4381
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-10",
+    "time": "18:00",
+    "attraction": "Campo San Polo",
+    "obs": "Café da Tarde",
+    "coords": [
+      12.3303,
+      45.4373
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-11",
+    "time": "08:00",
+    "attraction": "Ponte Rialto",
+    "obs": "",
+    "coords": [
+      12.3359,
+      45.438
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-11",
+    "time": "09:00",
+    "attraction": "Palácio Ducal",
+    "obs": "",
+    "coords": [
+      12.3404,
+      45.4338
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-11",
+    "time": "11:00",
+    "attraction": "Basílica de São Marcos",
+    "obs": "",
+    "coords": [
+      12.3397,
+      45.4345
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-11",
+    "time": "12:15",
+    "attraction": "Campanário de São Marcos",
+    "obs": "",
+    "coords": [
+      12.3389,
+      45.4343
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-11",
+    "time": "14:00",
+    "attraction": "Almoço",
+    "obs": "Calle Larga XXII Marzo",
+    "coords": [
+      12.502,
+      41.9015
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Veneza",
+    "date": "2026-07-11",
+    "time": "",
+    "attraction": "Jantar",
+    "obs": "Sugestão : Osteria al Cicheto",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Veneza > Milão",
+    "date": "2026-07-12",
+    "time": "08:00",
+    "attraction": "Hotel (Hotel Iq Milano)",
+    "obs": "Central Station area",
+    "coords": [
+      9.201266,
+      45.484229
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "Veneza > Milão",
+    "date": "2026-07-12",
+    "time": "",
+    "attraction": "Translado",
+    "obs": "Passagem",
+    "coords": [
+      11.2479,
+      43.7792
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Milão",
+    "date": "2026-07-12",
+    "time": "15:00",
+    "attraction": "Porta Nuova Shopping District",
+    "obs": "",
+    "coords": [
+      9.1895,
+      45.4847
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Milão",
+    "date": "2026-07-13",
+    "time": "08:00",
+    "attraction": "Duomo di Milano e Piazza del Duomo",
+    "obs": "",
+    "coords": [
+      9.1919,
+      45.4641
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Milão",
+    "date": "2026-07-13",
+    "time": "09:30",
+    "attraction": "Galeria Vittorio Emanuele II",
+    "obs": "",
+    "coords": [
+      9.1899,
+      45.4659
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Milão",
+    "date": "2026-07-13",
+    "time": "10:30",
+    "attraction": "Teatro alla Scala",
+    "obs": "",
+    "coords": [
+      9.1897,
+      45.4674
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Milão",
+    "date": "2026-07-13",
+    "time": "",
+    "attraction": "Almoço",
+    "obs": "Gastronomia Yamamoto",
+    "coords": [
+      12.502,
+      41.9015
+    ],
+    "type": "food"
+  },
+  {
+    "city": "Milão",
+    "date": "2026-07-13",
+    "time": "14:30",
+    "attraction": "Castello Sforzesco",
+    "obs": "",
+    "coords": [
+      9.1793,
+      45.4705
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Milão",
+    "date": "2026-07-13",
+    "time": "16:30",
+    "attraction": "Santa Maria delle Grazie",
+    "obs": "",
+    "coords": [
+      9.1708,
+      45.466
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Milão > Tirano",
+    "date": "2026-07-14",
+    "time": "",
+    "attraction": "Translado",
+    "obs": "Passagem",
+    "coords": [
+      11.2479,
+      43.7792
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Tirano > St.Moritz",
+    "date": "2026-07-14",
+    "time": "08:00",
+    "attraction": "Hotel (Hotel San Gian St Moritz)",
+    "obs": "St. Moritz",
+    "coords": [
+      9.834476,
+      46.484692
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "Tirano > St.Moritz",
+    "date": "2026-07-14",
+    "time": "",
+    "attraction": "Translado",
+    "obs": "Passagem",
+    "coords": [
+      11.2479,
+      43.7792
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "St.Moritz",
+    "date": "2026-07-14",
+    "time": "18:00",
+    "attraction": "Translado / Lazer",
+    "obs": "",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "St.Moritz",
+    "date": "2026-07-15",
+    "time": "10:00",
+    "attraction": "Passeio Trem regional até Alp Grüm para almoçar",
+    "obs": "",
+    "coords": [
+      10.0296,
+      46.3725
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "St.Moritz",
+    "date": "2026-07-15",
+    "time": "18:00",
+    "attraction": "Cafè, Bäckerei & Confiserie Hanselmann",
+    "obs": "Café da Tarde",
+    "coords": [
+      9.8398,
+      46.4975
+    ],
+    "type": "food"
+  },
+  {
+    "city": "St.Moritz > Zurich",
+    "date": "2026-07-16",
+    "time": "08:00",
+    "attraction": "Hotel (Hotel Marta)",
+    "obs": "Niederdorf",
+    "coords": [
+      8.544597,
+      47.375929
+    ],
+    "type": "hotel"
+  },
+  {
+    "city": "St.Moritz > Zurich",
+    "date": "2026-07-16",
+    "time": "10:00",
+    "attraction": "Trem",
+    "obs": "Passagem",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Zurich",
+    "date": "2026-07-16",
+    "time": "15:30",
+    "attraction": "Lindt Home of Chocolate Museum",
+    "obs": "Ingresso",
+    "coords": [
+      8.5532,
+      47.319
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Zurich",
+    "date": "2026-07-17",
+    "time": "Dia Todo",
+    "attraction": "Viagem de um dia a Grindelwald, Interlaken e Lauterbrunnen",
+    "obs": "Passagem + Ingresso",
+    "coords": [
+      8.0336,
+      46.6242
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Zurich > Lucerna",
+    "date": "2026-07-18",
+    "time": "10:00",
+    "attraction": "Trem",
+    "obs": "Passagem",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "train_station"
+  },
+  {
+    "city": "Lucerna",
+    "date": "2026-07-18",
+    "time": "12:00",
+    "attraction": "Cruzeiro",
+    "obs": "Ingresso",
+    "coords": [
+      8.3103,
+      47.0494
+    ],
+    "type": "attraction"
+  },
+  {
+    "city": "Viagem",
+    "date": "2026-07-19",
+    "time": "",
+    "attraction": "Voltar para Casa",
+    "obs": "",
+    "coords": [
+      12.4964,
+      41.9028
+    ],
+    "type": "attraction"
+  }
+]
